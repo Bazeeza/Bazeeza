@@ -43,3 +43,11 @@ Sur TryHackMe, on ne peut pas cliquer sur un badge pour savoir quelle salle le d
 
 ---
 
+<p align="center">
+  Une question sur un projet, ou juste envie de parler réseau ?<br>
+  <a href="mailto:info@bazeeza.ca"><b>info@bazeeza.ca</b></a>
+</p>
+
+<p align="center">
+  <img src="assets/pied.svg" width="100%" alt="bazeeza@github:~$ exit · connexion fermée"/>
+</p>
