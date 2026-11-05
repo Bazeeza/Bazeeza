@@ -30,3 +30,16 @@ Sur TryHackMe, on ne peut pas cliquer sur un badge pour savoir quelle salle le d
 
 ---
 
+## Boîte à outils
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=linux,ubuntu,windows,docker,aws,terraform,bash,powershell,py,git&theme=dark" alt="Linux, Ubuntu, Windows, Docker, AWS, Terraform, Bash, PowerShell, Python, Git"/>
+</p>
+
+<p align="center">
+  <code>Cisco IOS</code> <code>VLAN · OSPF · NAT · ACL</code> <code>FreePBX · SIP</code> <code>Wireshark</code><br>
+  <code>Zabbix</code> <code>SNMP</code> <code>Proxmox</code> <code>CIS Benchmark</code>
+</p>
+
+---
+
