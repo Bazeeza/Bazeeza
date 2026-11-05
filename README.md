@@ -10,3 +10,23 @@ Réseaux, téléphonie IP, supervision et sécurité. J'aime comprendre comment 
 
 Ce que je construis, je le documente, pour que n'importe qui puisse le refaire.
 
+---
+
+## Projet
+
+<table>
+<tr>
+<td valign="top">
+
+### TryHackMe Badge Finder
+Sur TryHackMe, on ne peut pas cliquer sur un badge pour savoir quelle salle le donne. Ce site fait le lien : **les 138 badges**, chacun avec la salle, le module ou le parcours qui le débloque. Site statique, avec recherche et vérification automatique des liens.
+
+`HTML` `JavaScript` `Python` `GitHub Actions` `GitHub Pages`<br>
+→ [**Le site**](https://bazeeza.github.io/thm-badge-finder/) · [**Le code**](https://github.com/Bazeeza/thm-badge-finder)
+
+</td>
+</tr>
+</table>
+
+---
+
